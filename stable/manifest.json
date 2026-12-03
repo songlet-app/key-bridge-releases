@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "version": "0.2.0",
+  "channel": "stable",
+  "name": "密钥工坊 0.2.0",
+  "notes": "## 新功能\n- feat(ui): 首次使用强制配置 Base Key\n- feat(tray): 增加系统托盘与更新角标\n- feat(update): 增加自动更新能力并完善发布流水线\n- feat: 新增密钥工坊独立桌面应用\n\n## 优化\n- build(windows): 资源版本号同步为 0.2.0\n- build(icons): 接入应用图标资源与 Windows 资源嵌入\n- refactor(ci): 改用部署密钥发布并托管产物到 Pages\n- refactor!: 统一项目命名为 key-bridge（不兼容变更）\n",
+  "publishedAt": "2026-12-03T02:26:38Z",
+  "artifacts": [
+    {
+      "url": "https://songlet-app.github.io/key-bridge-releases/stable/key-bridge-0.2.0-darwin-amd64.zip",
+      "platform": "darwin",
+      "arch": "amd64",
+      "size": 6510431,
+      "digestAlgo": "sha512",
+      "digest": "7KIFH6UZgwMFxAvymmmPyL1IUhh8AC86J/u4o8Gm5gZXqkDtf8iP8p5wF95BY+MBQXe9xD5jX/c+MheHuiUKvA==",
+      "signatureAlgo": "ed25519ph",
+      "signature": "RNsy2hOUz6Hnj5lq2cDuwwXpiCPS1f+FOkrzD+alPqPfN9hGbLO81/7pxxGGkhnn46yFk3/PYrHrMQoLSwXrBw=="
+    },
+    {
+      "url": "https://songlet-app.github.io/key-bridge-releases/stable/key-bridge-0.2.0-darwin-arm64.zip",
+      "platform": "darwin",
+      "arch": "arm64",
+      "size": 6065719,
+      "digestAlgo": "sha512",
+      "digest": "FvCRNEKqiFtt7SRST5KpXPFFkYXA23Wwo668KG5hAQfYZwlQJfctGpu7TAO2fI9xXfzvDtcACdV1BPIrxA+fMw==",
+      "signatureAlgo": "ed25519ph",
+      "signature": "ncoC2BYBuT+nikAeeaCwMnTSNt85lfth9PLYXoGJQpXThQuninR/W5jVufGTC024gkI7BY0xVX4EO3aQEUjKCw=="
+    },
+    {
+      "url": "https://songlet-app.github.io/key-bridge-releases/stable/key-bridge-0.2.0-windows-amd64.zip",
+      "platform": "windows",
+      "arch": "amd64",
+      "size": 4699975,
+      "digestAlgo": "sha512",
+      "digest": "lr7wr9zf2jgorCX95DtmN3MCIDbnFxh4RlLOC4ULtzn5FQQSAKsfdciSkOFRyOuItzB9dKA1ezyLaf7tuwR4xg==",
+      "signatureAlgo": "ed25519ph",
+      "signature": "oqMDmKQ2GCzEG13JYKOhULDZdWh72FtQFMXVDOUJAtaAkY1WEwrAL6nL2qgEmqUBhfXYTQrWp79uSAJBz/SGCA=="
+    }
+  ]
+}
