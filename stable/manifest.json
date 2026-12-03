@@ -1,40 +1,40 @@
 {
   "schemaVersion": 1,
-  "version": "0.2.0",
+  "version": "0.2.1",
   "channel": "stable",
-  "name": "密钥工坊 0.2.0",
-  "notes": "## 新功能\n- feat(ui): 首次使用强制配置 Base Key\n- feat(tray): 增加系统托盘与更新角标\n- feat(update): 增加自动更新能力并完善发布流水线\n- feat: 新增密钥工坊独立桌面应用\n\n## 优化\n- build(windows): 资源版本号同步为 0.2.0\n- build(icons): 接入应用图标资源与 Windows 资源嵌入\n- refactor(ci): 改用部署密钥发布并托管产物到 Pages\n- refactor!: 统一项目命名为 key-bridge（不兼容变更）\n",
-  "publishedAt": "2026-12-03T02:26:38Z",
+  "name": "密钥工坊 0.2.1",
+  "notes": "例行发布，无用户可感知的变更。\n",
+  "publishedAt": "2026-12-03T02:45:39Z",
   "artifacts": [
     {
-      "url": "https://songlet-app.github.io/key-bridge-releases/stable/key-bridge-0.2.0-darwin-amd64.zip",
+      "url": "https://songlet-app.github.io/key-bridge-releases/stable/key-bridge-0.2.1-darwin-amd64.zip",
       "platform": "darwin",
       "arch": "amd64",
-      "size": 6510431,
+      "size": 6510435,
       "digestAlgo": "sha512",
-      "digest": "7KIFH6UZgwMFxAvymmmPyL1IUhh8AC86J/u4o8Gm5gZXqkDtf8iP8p5wF95BY+MBQXe9xD5jX/c+MheHuiUKvA==",
+      "digest": "qBHhyYXKWAYhcYunz+kWQ2joHmNyVz3NW90A/okoJ352LmsNIEHsvI1H19beQmX8ZmqeRyQVQZUqD/L/2oLnZA==",
       "signatureAlgo": "ed25519ph",
-      "signature": "RNsy2hOUz6Hnj5lq2cDuwwXpiCPS1f+FOkrzD+alPqPfN9hGbLO81/7pxxGGkhnn46yFk3/PYrHrMQoLSwXrBw=="
+      "signature": "NVSWHpDZXXv8TnMxDTKxhDt+wGoq2OMOzcpep3GrLBu9FS2UuUZPzANvVynG0sIFal7TMY+lOgUSpXXAFRg7Dw=="
     },
     {
-      "url": "https://songlet-app.github.io/key-bridge-releases/stable/key-bridge-0.2.0-darwin-arm64.zip",
+      "url": "https://songlet-app.github.io/key-bridge-releases/stable/key-bridge-0.2.1-darwin-arm64.zip",
       "platform": "darwin",
       "arch": "arm64",
-      "size": 6065719,
+      "size": 6065721,
       "digestAlgo": "sha512",
-      "digest": "FvCRNEKqiFtt7SRST5KpXPFFkYXA23Wwo668KG5hAQfYZwlQJfctGpu7TAO2fI9xXfzvDtcACdV1BPIrxA+fMw==",
+      "digest": "A5lrX9b1M1NHoapS8PsIdcg4dLIrnmIlXjoyoa2sulhZivK/aG2QQHH9YpHg6GtpS49z7kIyWiGVWjOYyjF9dw==",
       "signatureAlgo": "ed25519ph",
-      "signature": "ncoC2BYBuT+nikAeeaCwMnTSNt85lfth9PLYXoGJQpXThQuninR/W5jVufGTC024gkI7BY0xVX4EO3aQEUjKCw=="
+      "signature": "LCrZg7ht4hXRiRAdcuyVugtLQB2Q4GFGaxLSMFo1jZ2G3hAFMZx9FwX6rcl3boOJZG2w8MN1jYU1JrBtxXbqAg=="
     },
     {
-      "url": "https://songlet-app.github.io/key-bridge-releases/stable/key-bridge-0.2.0-windows-amd64.zip",
+      "url": "https://songlet-app.github.io/key-bridge-releases/stable/key-bridge-0.2.1-windows-amd64.zip",
       "platform": "windows",
       "arch": "amd64",
-      "size": 4699975,
+      "size": 4699974,
       "digestAlgo": "sha512",
-      "digest": "lr7wr9zf2jgorCX95DtmN3MCIDbnFxh4RlLOC4ULtzn5FQQSAKsfdciSkOFRyOuItzB9dKA1ezyLaf7tuwR4xg==",
+      "digest": "DPq4BKeRxFgyrUzwP7BthZWi5HojNhrDaR6k5hUojyi6NK9rY7TpUcss7RYzxgkzMLN0jCPv4jwmy7H8KVA2eQ==",
       "signatureAlgo": "ed25519ph",
-      "signature": "oqMDmKQ2GCzEG13JYKOhULDZdWh72FtQFMXVDOUJAtaAkY1WEwrAL6nL2qgEmqUBhfXYTQrWp79uSAJBz/SGCA=="
+      "signature": "HozqXUdCVYfpviagmDs+wQza78/rz3OopE5dtejLj7zn/HTF3VFFw+bXP6SGDew0LToav9MgH3lgYcamVOFGBQ=="
     }
   ]
 }
