@@ -1,40 +1,40 @@
 {
   "schemaVersion": 1,
-  "version": "0.2.1",
+  "version": "0.2.2",
   "channel": "stable",
-  "name": "密钥工坊 0.2.1",
-  "notes": "例行发布，无用户可感知的变更。\n",
-  "publishedAt": "2026-12-03T02:45:39Z",
+  "name": "密钥工坊 0.2.2",
+  "notes": "## 修复\n- fix(update): 修复 Windows 特殊目录被误判为不可写\n- fix(logging): 修复 GUI 启动时日志全部丢失\n",
+  "publishedAt": "2026-12-03T03:23:19Z",
   "artifacts": [
     {
-      "url": "https://songlet-app.github.io/key-bridge-releases/stable/key-bridge-0.2.1-darwin-amd64.zip",
+      "url": "https://songlet-app.github.io/key-bridge-releases/stable/key-bridge-0.2.2-darwin-amd64.zip",
       "platform": "darwin",
       "arch": "amd64",
-      "size": 6510435,
+      "size": 6510997,
       "digestAlgo": "sha512",
-      "digest": "qBHhyYXKWAYhcYunz+kWQ2joHmNyVz3NW90A/okoJ352LmsNIEHsvI1H19beQmX8ZmqeRyQVQZUqD/L/2oLnZA==",
+      "digest": "Bu1jc7omXZ5ge4HB5sipIF+KOP9WLIKzfENEKoH4XqCU4ECN2RBO/pqgIa3IN+hz7aTBWNZmR7NCTjOl7XpH5w==",
       "signatureAlgo": "ed25519ph",
-      "signature": "NVSWHpDZXXv8TnMxDTKxhDt+wGoq2OMOzcpep3GrLBu9FS2UuUZPzANvVynG0sIFal7TMY+lOgUSpXXAFRg7Dw=="
+      "signature": "1reswX2dJLQ/Zj+zwQuesF3xtdKpuojSpFYDGccuLpxAYyaG6JRlVLPMWPS0XfQqkJrOcddSVchapCK30Z5yBQ=="
     },
     {
-      "url": "https://songlet-app.github.io/key-bridge-releases/stable/key-bridge-0.2.1-darwin-arm64.zip",
+      "url": "https://songlet-app.github.io/key-bridge-releases/stable/key-bridge-0.2.2-darwin-arm64.zip",
       "platform": "darwin",
       "arch": "arm64",
-      "size": 6065721,
+      "size": 6066545,
       "digestAlgo": "sha512",
-      "digest": "A5lrX9b1M1NHoapS8PsIdcg4dLIrnmIlXjoyoa2sulhZivK/aG2QQHH9YpHg6GtpS49z7kIyWiGVWjOYyjF9dw==",
+      "digest": "dA8xxrJaAAK6t2x6t9pmmd0ijfOlMly8GSRfGWrqyRzU9QYUATd4KsjLC/thoWROKEXjv7JlORTnsiSFqfa3gA==",
       "signatureAlgo": "ed25519ph",
-      "signature": "LCrZg7ht4hXRiRAdcuyVugtLQB2Q4GFGaxLSMFo1jZ2G3hAFMZx9FwX6rcl3boOJZG2w8MN1jYU1JrBtxXbqAg=="
+      "signature": "hb6xyzMoFYDrlXMOdBijKl7zc/HPO4eDzQADlX7uU9W0SCtb52ZYk7XAN/COLEf3XlJS+1GP53WQPyPmPWNEBQ=="
     },
     {
-      "url": "https://songlet-app.github.io/key-bridge-releases/stable/key-bridge-0.2.1-windows-amd64.zip",
+      "url": "https://songlet-app.github.io/key-bridge-releases/stable/key-bridge-0.2.2-windows-amd64.zip",
       "platform": "windows",
       "arch": "amd64",
-      "size": 4699974,
+      "size": 4700772,
       "digestAlgo": "sha512",
-      "digest": "DPq4BKeRxFgyrUzwP7BthZWi5HojNhrDaR6k5hUojyi6NK9rY7TpUcss7RYzxgkzMLN0jCPv4jwmy7H8KVA2eQ==",
+      "digest": "d5R6M2iU57mhRG1HDRJjw/1yQY0oItXYwvjIYAPFViDe1cBMonMJUscC8p8Ts35L8RyrknFhiMLW9WGyrbzP6A==",
       "signatureAlgo": "ed25519ph",
-      "signature": "HozqXUdCVYfpviagmDs+wQza78/rz3OopE5dtejLj7zn/HTF3VFFw+bXP6SGDew0LToav9MgH3lgYcamVOFGBQ=="
+      "signature": "vlqVGHJQbpDjEwB5yB1ZEu401KzjaN2dh2Kz5YHk1jhCwYNXLI6PIx83DAm2/XcKUil5HA8Jq6AHHGabVd3aAw=="
     }
   ]
 }
